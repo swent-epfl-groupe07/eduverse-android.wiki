@@ -11,4 +11,4 @@
  * As a user, I want to have a Pomodoro timer tool so that i can use it to track my studying time and breaks
  * As a user, I want to be able to manage the files in my folders so that I can have only what interests me in it
  * As a user, I want to save the photo I’ve taken into my gallery or a specific folder in the app so that I can access it later
- 
+ * As a user, I want to be able to share my files via social or messaging platforms so that I can send them to my friends or colleagues.
