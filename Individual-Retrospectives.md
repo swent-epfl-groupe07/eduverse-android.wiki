@@ -1,3 +1,3 @@
 - [Mathieu Collet](https://docs.google.com/spreadsheets/d/1X06PFiTN2OJ-DDeFCluENSrtJ-k4NSxQD7ohOEmSwbA/edit?gid=0#gid=0)
 - [Ali EL BOUIRI](https://docs.google.com/spreadsheets/d/1PsKtnnpv7kUrNN1Z4jT6IEXVbdX79QDKj18Xp-ovL-o/edit?usp=sharing)
-- [Abdellah JANATI IDRISSI]https://docs.google.com/spreadsheets/d/19H797mfg4N_R_XzRyLA_N5TP5-jkQfsNEZpjEgznBPY/edit?gid=1879341638#gid=1879341638
+- [Abdellah JANATI IDRISSI](https://docs.google.com/spreadsheets/d/19H797mfg4N_R_XzRyLA_N5TP5-jkQfsNEZpjEgznBPY/edit?gid=1879341638#gid=1879341638)
