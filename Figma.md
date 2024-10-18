@@ -1,1 +1,1 @@
-[M1](https://www.figma.com/design/pCqcu3Esm8iRZTouX3mvMP/eduverse?version-id=6882257577&t=i3cATKE3nFSMNaS3-0)
+[M1 FIGMA](https://www.figma.com/design/pCqcu3Esm8iRZTouX3mvMP/eduverse?node-id=0-1&t=bbpuD78a8odfbh5d-1)
