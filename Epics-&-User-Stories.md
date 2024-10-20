@@ -7,7 +7,6 @@
  * As a user, I want to be able to add my tasks to a weekly time table, so that I can plan my study week
  * As a user, I want to be able to add shortcuts to courses folders, so that I can quickly access the folders I use the most 
  * As a user, I want to be able to add course folders, so I can keep the files related to each course in one place
- * As a user, I want to be able to update my profile settings so that my profile data is up to date
  * As a user, I want to have a Pomodoro timer tool so that i can use it to track my studying time and breaks
  * As a user, I want to be able to manage the files in my folders so that I can have only what interests me in it
  * As a user, I want to save the photo I’ve taken into my gallery so that I can access it later
