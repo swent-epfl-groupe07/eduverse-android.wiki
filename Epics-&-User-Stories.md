@@ -14,9 +14,11 @@
 ### **Epic 2: As a user, I want to have access to useful tools that will help me in my studies**
 
 **User stories:**
- * As a user, I want to have a Pomodoro timer tool so that i can use it to track my studying time and breaks*
- * As a user, I want to be able to bind todos to my pomodoro sessions, so that I can track the time I spend working on each todo*
+ * As a user, I want to have a Pomodoro timer tool so that i can use it to track my studying time and breaks
+ * As a user, I want to be able to bind todos to my pomodoro sessions, so that I can track the time I spend working on each todo
  * As a user, I want to be able to add my tasks to a weekly time table, so that I can plan my study week
+ * As a user, I want to be able to add events in my time table, so that I can plan my weeks with activities that are not tasks
+ * As a user, I want to receive notifications when I have a task planned, so that I remember to start working
  * As a user, I want to be able to add shortcuts to courses folders, so that I can quickly access the folders I use the most
  * As a user, I want to be able to open the camera from the app interface so that I can take a picture with my device
  * As a user, I want to save the photo I’ve taken into my gallery so that I can access it later
