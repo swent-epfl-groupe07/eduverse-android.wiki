@@ -1,1 +1,1 @@
-![Capture d'écran 2024-10-18 033054](https://github.com/user-attachments/assets/9b5a365c-7b19-4486-b11e-ecb759e69de5)
+<img width="1180" alt="Capture d’écran 2024-11-15 à 12 42 36" src="https://github.com/user-attachments/assets/c0189b40-096c-41ea-8ac4-d785b18562e2">
