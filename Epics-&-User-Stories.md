@@ -28,7 +28,6 @@
  * As a user, I want to be able to generate summarizes of my lectures, so that I can review the key points of the latter at a glance
  * As a user, I want to have a todo list, so that I can keep track of the tasks I need to do
  * As a user, I want to have a calculator in the app, so that I don't need to switch out of the app when I need to perform calculations while I'm studying
- * As a user of the platform, I want to be able to like photos and videos and post my own media, so that I can share content and interact with other users' posts.
 
 ### **Epic 3: As a user, I want to be able to interact with other users**
 
@@ -39,6 +38,7 @@
  * As a user, I want to be able to see a list of my followers and who I am following, so that I can manage my connections on the platform
  * As a user, I want to be able to follow and unfollow people, so that I can switch between a general feed and a 'Following' tab to see content specifically from users I follow
  * As a user, I want to be able to search for people within the feed tab, so that I can easily find and follow users whose content interests me
+ * As a user of the platform, I want to be able to like photos and videos and post my own media, so that I can share content and interact with other users' posts.
 
 
  
