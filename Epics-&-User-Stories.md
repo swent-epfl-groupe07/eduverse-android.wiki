@@ -31,7 +31,6 @@
 ### **Epic 3: As a user, I want to be able to interact with other users**
 
 **User stories:**
- * As a user, I want to be able to share my files via social or messaging platforms so that I can send them to my friends or colleagues
  * As a user, I want to see a feed of videos from other users, so that I can discover new content and learn from my peers
  * As a user, I want to be able to comment videos on the feed, so that I can engage with the content and connect with other users
  * As a user, I want to be able to see a list of my followers and who I am following, so that I can manage my connections on the platform
