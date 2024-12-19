@@ -1,2 +1,2 @@
 
-<img width="1180" alt="Capture d’écran 2024-11-15 à 12 42 36" src="https://github.com/user-attachments/assets/52a80040-e4ab-4525-8659-c8e58073fa05">
+<img width="918" alt="Capture d’écran 2024-12-19 à 17 59 12" src="https://github.com/user-attachments/assets/098deda8-7427-4248-904a-d8bf5a69597a" />
