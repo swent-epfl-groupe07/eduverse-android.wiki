@@ -6,7 +6,6 @@
  * As a user, I want to be able to manage the widgets on my dashboard, so that it reflects my personal preferences and study habits
  * As a user, I want to be able to add course folders, so I can keep the files related to each course in one place
  * As a user, I want to be able to manage the files in my folders so that I can have only what interests me in it
- * As a user, I want to easily access information about the app, including its version, terms of service, and privacy policy, so that I can understand my rights and responsibilities, as well as how my data is handled
  * As a user, I want to be able to save videos to my personal library, so that I can revisit useful content later
  * As a user, I want to be able to edit my profile information, including my bio, profile picture, and username, so that my profile reflects my identity on EduVerse
  * As a user, I want to have a profile page where I can see all my uploaded videos and photos, both public and private, so that I can manage and showcase my content
