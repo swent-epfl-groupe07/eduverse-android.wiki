@@ -1,1 +1,2 @@
-<img width="1064" alt="data_model" src="https://github.com/user-attachments/assets/be22b326-bb01-4226-be03-65a50874184c">
+![image](https://github.com/user-attachments/assets/9ec6221d-723a-4afe-afe9-6390dcf84758)
+
